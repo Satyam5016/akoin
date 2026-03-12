@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <!-- IDR Full Logo: Cube icon + Institute of Digital Risk text -->
+  
+  <!-- Cube Icon -->
+  <g transform="translate(5, 5)">
+    <!-- Top face of cube -->
+    <polygon points="45,5 81,23 45,41 9,23" fill="#FF6B00"/>
+    <!-- Left face of cube -->
+    <polygon points="9,23 45,41 45,77 9,59" fill="#1A1A1A"/>
+    <!-- Right face of cube -->
+    <polygon points="45,41 81,23 81,59 45,77" fill="#333333"/>
+    <!-- Highlight edge lines -->
+    <line x1="45" y1="5" x2="45" y2="41" stroke="#FF8C33" stroke-width="0.5" opacity="0.4"/>
+    <line x1="9" y1="23" x2="45" y2="41" stroke="#FF8C33" stroke-width="0.5" opacity="0.3"/>
+    <line x1="81" y1="23" x2="45" y2="41" stroke="#FF8C33" stroke-width="0.5" opacity="0.3"/>
+  </g>
+
+  <!-- Text: IDR -->
+  <text x="105" y="45" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1A1A1A" letter-spacing="2">IDR</text>
+  
+  <!-- Text: Institute of Digital Risk -->
+  <text x="105" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#555555" letter-spacing="0.5">Institute of Digital Risk</text>
+</svg>
